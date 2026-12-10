@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#3156d8">
+<title>UniPrep | Student Study Space</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar"><a class="brand" href="#" data-page="dashboard"><span class="brand-mark">U</span><span><b>UniPrep</b><small>Student Study Space</small></span></a>
+<nav class="nav"><p class="nav-caption">WORKSPACE</p>
+<a class="nav-link active" href="#" data-page="dashboard"><span>⌂</span>Dashboard</a><a class="nav-link" href="#" data-page="courses"><span>▤</span>My Courses</a><a class="nav-link" href="#" data-page="notes"><span>✎</span>Notes</a><a class="nav-link" href="#" data-page="materials"><span>▧</span>Study Materials</a><a class="nav-link" href="#" data-page="cbt"><span>☑</span>CBT Practice</a><a class="nav-link" href="#" data-page="flashcards"><span>▣</span>Flashcards</a><a class="nav-link" href="#" data-page="timetable"><span>▦</span>Timetable</a><a class="nav-link" href="#" data-page="progress"><span>↗</span>Academic Progress</a><a class="nav-link" href="#" data-page="gpa"><span>◉</span>GPA Calculator</a>
+</nav><div class="sidebar-foot"><a class="nav-link" href="#" data-page="settings"><span>⚙</span>Settings</a><div class="profile"><div class="avatar">U</div><div><b>My Study Space</b><small>Personal workspace</small></div></div></div></aside>
+<main class="main"><header class="topbar"><div><p class="eyebrow">YOUR ACADEMIC SPACE</p><h1 id="page-title">Dashboard</h1></div><div class="topbar-actions"><div id="account-area" class="account-area"></div><button type="button" class="theme-toggle" id="theme-toggle" data-action="toggle-theme" aria-label="Switch to dark mode" title="Switch to dark mode"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span></button><div class="today" id="today"></div></div></header><div id="view" class="view"></div><footer class="footer">UniPrep · Your personal study space</footer></main>
+</div><script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script><script>if(window.pdfjsLib){pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"}</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.8.0/mammoth.browser.min.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="script.js"></script></body></html>
